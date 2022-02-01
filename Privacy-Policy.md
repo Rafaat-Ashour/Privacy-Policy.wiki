@@ -1,4 +1,4 @@
-**Privacy Policy**
+**Cubes World Privacy Policy**
 
 Rafaat Ashour built the Cubes World app as a Free app. This SERVICE is provided by Rafaat Ashour at no cost and is intended for use as is.
 
