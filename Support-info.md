@@ -6,5 +6,3 @@ for any issue you have you could contact us at our email: cubesworldgame@gmail.c
 
 and follow us on Facebook: https://www.facebook.com/cubesworldgame/
 and Twitter: https://twitter.com/cubesworldgame
-
-...
