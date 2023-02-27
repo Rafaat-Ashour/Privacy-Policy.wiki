@@ -53,7 +53,7 @@ This Service may contain links to other sites. If you click on a third-party lin
 These Services do not address anyone under the age of 13. I do not knowingly collect personally identifiable information from children under 13 years of age. In the case I discover that a child under 13 has provided me with personal information, I immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact me so that I will be able to do the necessary actions.
 
 **Facebook User data deletion**
-any user wanna request delete data out app using throw Facebook service email us at cubesworldgame@gmail.com with User data deletion subject and provice us account details.
+any user wanna request delete data out app using throw Facebook service email us at cubes_world@arabtracer.com with User data deletion subject and provice us account details.
 
 **Changes to This Privacy Policy**
 
@@ -63,4 +63,4 @@ This policy is effective as of 2050-01-01
 
 **Contact Us**
 
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at cubesworldgame@gmail.com.
+If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at cubes_world@arabtracer.com.
