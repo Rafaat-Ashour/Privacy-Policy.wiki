@@ -60,4 +60,4 @@ This policy is effective as of 2050-01-01
 
 **Contact Us**
 
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at cubesworldgame@gmail.com.
+If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at cubes_world@arabtracer.com.
