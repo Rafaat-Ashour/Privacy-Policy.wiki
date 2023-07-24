@@ -12,12 +12,16 @@ The terms used in this Privacy Policy have the same meanings as in our Terms and
 
 For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information, including but not limited to User ID ,Device ID, Purchase History, Product Interaction, Advertising Data, Other Usage Data, Performance Data, Other Data Types. The information that I request will be retained on your device and is not collected by me in any way.
 
+**Information Collection and Use as Player**
+For a better experience, while using our Service, i require you to provide us with certain personally identifiable information, including but not limited to User ID ,Device ID, Game Score. The information that I request will be saved on Playfab Service for Login service and leaderboard score.
+
 The app does use third-party services that may collect information used to identify you.
 
 Link to the privacy policy of third-party service providers used by the app
 
 *   [Google Play Services](https://www.google.com/policies/privacy/)
 *   [Unity](https://unity3d.com/legal/privacy-policy)
+*   [Playfab](https://playfab.com/privacy-terms//)
 
 **Log Data**
 
